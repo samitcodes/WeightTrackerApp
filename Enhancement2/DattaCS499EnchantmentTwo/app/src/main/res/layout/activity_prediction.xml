@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7FAFC">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+
+        <TextView
+            android:id="@+id/pageTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your Weight Journey"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#2D3748"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:layout_marginBottom="4dp"/>
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Track your progress and see your predicted trend!"
+            android:textSize="15sp"
+            android:textColor="#718096"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"
+            android:fontFamily="sans-serif"/>
+
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/summary_card_bg"
+            android:elevation="5dp"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/predictionText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Loading your prediction..."
+                android:textSize="17sp"
+                android:textColor="#2F855A"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:fontFamily="sans-serif-medium" />
+
+            <TextView
+                android:id="@+id/predictionSubtext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Stay consistent! You're on track toward your goal."
+                android:textSize="14sp"
+                android:textColor="#4A5568"
+                android:gravity="center"
+                android:layout_marginTop="6dp"
+                android:fontFamily="sans-serif" />
+        </LinearLayout>
+
+        <!--chart card-->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/chart_card_bg"
+            android:elevation="6dp"
+            android:padding="12dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Weight Prediction Trend"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#2D3748"
+                android:layout_marginBottom="8dp"
+                android:fontFamily="sans-serif-medium"/>
+
+            <com.github.mikephil.charting.charts.LineChart
+                android:id="@+id/predictionChart"
+                android:layout_width="match_parent"
+                android:layout_height="350dp"
+                android:background="#FFFFFF"
+                android:padding="8dp" />
+        </LinearLayout>
+
+
+        <Button
+            android:id="@+id/btnGoBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="← Go Back"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:fontFamily="sans-serif-medium"
+            android:background="@drawable/rounded_button_bg"
+            android:elevation="4dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="30dp" />
+
+        =
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💪 Keep going! Every step counts toward your goal!"
+            android:textSize="14sp"
+            android:textColor="#718096"
+            android:gravity="center"
+            android:fontFamily="sans-serif-medium"/>
+    </LinearLayout>
+</ScrollView>
+
+
